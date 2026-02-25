@@ -138,7 +138,7 @@ export default function App() {
 
   useEffect(() => {
     Intercom({
-      app_id: 'bevgctfp',
+      app_id: import.meta.env.VITE_INTERCOM_APP_ID,
     });
   }, []);
 
